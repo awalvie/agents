@@ -9,7 +9,7 @@
     {
       "name": "agents",
       "source": "./",
-      "description": "Skills for Claude Code: think first, write plainly, design from user needs, and a team flow from idea to shipped code."
+      "description": "Skills for Claude Code: think first, write plainly, design from user needs, plus mattpocock/skills and rules to lead a team of agents."
     }
   ]
 }
