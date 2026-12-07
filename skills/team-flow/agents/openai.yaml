@@ -1,0 +1,5 @@
+interface:
+  display_name: "Team flow"
+  short_description: "Find the team skill for the next step"
+policy:
+  allow_implicit_invocation: false
