@@ -1,11 +1,11 @@
 ---
 name: team-implement-spec
-description: "Implement the result of /to-spec and /to-tickets in code. Team copy of mattpocock-skills:implement-spec that the lead agent and its subagents may invoke. Use it when the lead runs this step of the team flow."
+description: "Implement the result of /team-to-spec and /team-to-tickets in code. Team version of implement-spec from mattpocock/skills, for the lead agent and its subagents. Use it when the lead runs this step of the team flow."
 ---
 
 You have been provided a spec. This spec should have tickets associated with it, describing how to implement the spec.
 
-The issue tracker should have been provided to you. If not, tell the user to run `/setup-matt-pocock-skills`.
+The issue tracker should have been provided to you. If not, tell the user to run `/setup-skills`.
 
 The goal is the entire spec implemented on a single **integration branch**, with every ticket resolved the way the issue tracker closes work.
 

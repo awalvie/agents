@@ -1,6 +1,6 @@
 ---
 name: team-grill-with-docs
-description: "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. Team copy of mattpocock-skills:grill-with-docs that the lead agent and its subagents may invoke. Use it when the lead runs this step of the team flow."
+description: "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. Team version of grill-with-docs from mattpocock/skills, for the lead agent and its subagents. Use it when the lead runs this step of the team flow."
 ---
 
 Call the Skill tool twice, for "grilling" and "domain-modeling".

@@ -1,6 +1,6 @@
 ---
 name: team-implement
-description: "Implement a piece of work based on a spec or set of tickets. Team copy of mattpocock-skills:implement that the lead agent and its subagents may invoke. Use it when the lead runs this step of the team flow."
+description: "Implement a piece of work based on a spec or set of tickets. Team version of implement from mattpocock/skills, for the lead agent and its subagents. Use it when the lead runs this step of the team flow."
 ---
 
 Implement the work described by the user in the spec or tickets.

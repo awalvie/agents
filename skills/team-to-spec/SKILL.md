@@ -1,11 +1,11 @@
 ---
 name: team-to-spec
-description: "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed. Team copy of mattpocock-skills:to-spec that the lead agent and its subagents may invoke. Use it when the lead runs this step of the team flow."
+description: "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed. Team version of to-spec from mattpocock/skills, for the lead agent and its subagents. Use it when the lead runs this step of the team flow."
 ---
 
 This skill takes the current conversation context and codebase understanding and produces a spec. Do NOT interview the user; just synthesize what you already know.
 
-The issue tracker and triage label vocabulary should have been provided to you. If not, tell the user to run `/setup-matt-pocock-skills`.
+The issue tracker and triage label vocabulary should have been provided to you. If not, tell the user to run `/setup-skills`.
 
 ## Process
 

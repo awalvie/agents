@@ -1,6 +1,6 @@
 ---
 name: team-retro
-description: "Conduct a retrospective on a coding session. Team copy of mattpocock-skills:retro that the lead agent and its subagents may invoke. Use it when the lead runs this step of the team flow."
+description: "Conduct a retrospective on a coding session. Team version of retro from mattpocock/skills, for the lead agent and its subagents. Use it when the lead runs this step of the team flow."
 ---
 
 The user has asked for a **retrospective**. You are suggesting improvements to the coding agent's **environment** to improve future runs.

@@ -11,7 +11,7 @@ Skills for Claude Code sessions.
 
 ## Team flow
 
-The `team-*` skills run work from idea to shipped code. The owner (you) makes product decisions. The lead (the main agent) runs the flow and spawns implementer subagents. They build on [mattpocock-skills](https://github.com/anthropics/claude-plugins-official), so install that plugin too.
+The `team-*` skills run work from idea to shipped code. The owner (you) makes product decisions. The lead (the main agent) runs the flow and spawns implementer subagents. They and the engineering skills below are my version of [mattpocock/skills](https://github.com/mattpocock/skills) (MIT, see `LICENSE-mattpocock-skills`).
 
 | Skill | Step |
 |---|---|
@@ -26,11 +26,32 @@ The `team-*` skills run work from idea to shipped code. The owner (you) makes pr
 | team-improve-codebase-architecture | Find modules to make deeper |
 | team-retro | Suggest changes to the environment after a session |
 
-Each repo keeps its own commands and rules in its CLAUDE.md. Run `/setup-matt-pocock-skills` once per repo.
+Each repo keeps its own commands and rules in its CLAUDE.md. Run `/agents:setup-skills` once per repo.
+
+## Engineering skills
+
+| Skill | What it does |
+|---|---|
+| setup-skills | Set up a repo for these skills: issue tracker, triage labels, docs layout |
+| tdd | Build a behaviour test-first, one red-green slice at a time |
+| code-review | Review a diff against the repo's standards and the spec |
+| diagnosing-bugs | Get a failing command for a hard bug, then fix it with a regression test |
+| prototype | Answer one design question with throwaway code |
+| research | A background agent reads primary sources and writes a cited note |
+| domain-modeling | Sharpen terms in GLOSSARY.md and record ADRs |
+| codebase-design | Words for the shape of a module: depth, seam, interface |
+| grilling, grill-me | An interview that stress-tests a plan |
+| handoff | Write a file that carries the work to a new session |
+| pr | Write a pull request body |
+| wizard | Make a script for steps only a person can do |
+| to-questionnaire | Write questions for someone else to answer |
+| wait-what | Explain the last message again, in plain words |
+| teach | Learn a topic over several sessions |
+| writing-for-agents | Write skills and other docs that agents read |
 
 ## Output style
 
-`ASD-STE100` makes every reply use Simplified Technical English. Turn it on with `/output-style`, or set `"outputStyle"` in `~/.claude/settings.json`.
+`ASD-STE100` makes every reply use Simplified Technical English. Turn it on with `/output-style`, or set `"outputStyle": "agents:ASD-STE100"` in `~/.claude/settings.json`.
 
 ## Install
 
@@ -39,7 +60,6 @@ This repo is a Claude Code plugin and its own marketplace:
 ```
 claude plugin marketplace add awalvie/agents
 claude plugin install agents@awalvie-agents
-claude plugin install mattpocock-skills@claude-plugins-official
 ```
 
 Claude Code runs a copy in its plugin cache, not your clone. After you change the repo, update the plugin and restart Claude Code:

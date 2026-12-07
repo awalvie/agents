@@ -1,6 +1,6 @@
 ---
 name: team-flow
-description: "Tells which team skill fits the next step, from idea to shipped code. A router over the team-* skills in this plugin and the mattpocock-skills they call. Use it when you or the owner ask what to do next, or which skill to run."
+description: "Tells which team skill fits the next step, from idea to shipped code. A router over the skills in this plugin. Use it when you or the owner ask what to do next, or which skill to run."
 disable-model-invocation: true
 ---
 
@@ -43,6 +43,6 @@ Keep steps 1 to 3 in one context window, so the spec and tickets build on the gr
 
 At the end of a phase, choose: continue, `/clear`, `/handoff`, a subagent, or `/compact`. See [PHASE-BOUNDARIES.md](PHASE-BOUNDARIES.md) for the order of the questions.
 
-## Needs
+## Setup
 
-The `mattpocock-skills` plugin gives `tdd`, `code-review`, `research`, `prototype`, `diagnosing-bugs`, `domain-modeling`, `codebase-design` and `/setup-matt-pocock-skills`. Run that setup once per repo, so the skills know the issue tracker and labels.
+Run `/setup-skills` once per repo, so the skills know the issue tracker, the triage labels and the docs layout.

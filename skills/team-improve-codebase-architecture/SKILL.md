@@ -1,6 +1,6 @@
 ---
 name: team-improve-codebase-architecture
-description: "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. Team copy of mattpocock-skills:improve-codebase-architecture that the lead agent and its subagents may invoke. Use it when the lead runs this step of the team flow."
+description: "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. Team version of improve-codebase-architecture from mattpocock/skills, for the lead agent and its subagents. Use it when the lead runs this step of the team flow."
 ---
 
 # Improve Codebase Architecture
