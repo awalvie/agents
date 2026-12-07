@@ -8,7 +8,6 @@ Skills for Claude Code sessions, as one plugin.
 |---|---|
 | think-first | Understand the person and the problem before acting |
 | simple-english | Write or check text with ASD-STE100 Simplified Technical English |
-| concise | Rewrite each reply for the most information in the fewest words. A hook adds it to every prompt |
 | design | Design a screen from user needs to a reviewed prototype |
 | team-lead | Rules that change the flow skills when the main agent leads a team of Sonnet agents |
 
@@ -53,6 +52,16 @@ Claude Code runs a copy in its plugin cache. After you push a change, update the
 claude plugin update agents@awalvie-agents
 ```
 
+## Other plugins
+
+I use [Impeccable](https://github.com/pbakaus/impeccable) for design work. Its engine sends an anonymous ping when it picks a design direction. To turn telemetry off for all projects, set this in `~/.claude/settings.json`. Then the engine also skips update checks, and new designs get no directions from its online catalog.
+
+```json
+"env": { "DO_NOT_TRACK": "1" }
+```
+
+The engine also writes to `~/.impeccable/`. To keep a project out of the home folder, set `IMPECCABLE_HOME` or `IMPECCABLE_BIN` in that project's settings.
+
 ## Layout
 
 ```
@@ -60,5 +69,4 @@ claude plugin update agents@awalvie-agents
 skills/<skill>/    a skill: SKILL.md and anything it needs
 scripts/           sync-upstream.sh
 output-styles/     output styles
-hooks/hooks.json   hooks that run in every session with the plugin
 ```

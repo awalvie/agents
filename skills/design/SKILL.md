@@ -1,6 +1,6 @@
 ---
 name: design
-description: Design or change anything that people use or read, such as a screen, a page, a form, a command-line tool, a document, an API or a deck, from what its users need to a reviewed prototype. Use before you make a design, before you present one, and when the person rejects one. Use it with think-first and concise.
+description: Design or change anything that people use or read, such as a screen, a page, a form, a command-line tool, a document, an API or a deck, from what its users need to a reviewed prototype. Use before you make a design, before you present one, and when the person rejects one. Use it with think-first.
 ---
 
 # Design
