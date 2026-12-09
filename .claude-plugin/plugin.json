@@ -1,6 +1,6 @@
 {
   "name": "agents",
-  "description": "Skills for Claude Code: think first, write plainly, design from user needs, plus mattpocock/skills and rules to lead a team of agents.",
+  "description": "Skills for Claude Code: mattpocock/skills under short names, plus rules to lead a team of agents.",
   "author": {
     "name": "awalvie"
   },
@@ -8,9 +8,13 @@
   "repository": "https://github.com/awalvie/agents",
   "keywords": [
     "skills",
-    "writing",
-    "design",
-    "workflow"
+    "workflow",
+    "engineering"
   ],
-  "outputStyles": "./output-styles/"
+  "outputStyles": "./output-styles/",
+  "skills": [
+    "./skills/engineering/",
+    "./upstream/engineering/",
+    "./upstream/productivity/"
+  ]
 }

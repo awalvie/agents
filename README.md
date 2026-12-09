@@ -4,16 +4,17 @@ Skills for Claude Code sessions, as one plugin.
 
 ## My skills
 
+My skills are in `skills/<category>/<skill>/`. Now there is one:
+
 | Skill | What it does |
 |---|---|
-| think-first | Understand the person and the problem before acting |
-| simple-english | Write or check text with ASD-STE100 Simplified Technical English |
-| design | Design a screen from user needs to a reviewed prototype |
-| team-lead | Rules that change the flow skills when the main agent leads a team of Sonnet agents |
+| `engineering/team-lead` | Rules that change the upstream flow skills when the main agent leads a team of Sonnet implementers |
+
+To add a skill, make its folder and run `scripts/sync-upstream.sh`. The script adds each new category folder to `plugin.json`.
 
 ## Skills from mattpocock/skills
 
-All other folders in `skills/` are copies of [mattpocock/skills](https://github.com/mattpocock/skills) (MIT, see `LICENSE-mattpocock-skills`). Do not edit them: the next sync overwrites them. Put changes in `team-lead` or in a repo's CLAUDE.md.
+`upstream/<category>/<skill>/` holds copies of [mattpocock/skills](https://github.com/mattpocock/skills) (MIT, see `LICENSE-mattpocock-skills`). Do not edit them: the next sync overwrites them. Put changes in `team-lead` or in a repo's CLAUDE.md.
 
 Two skills get new names:
 
@@ -29,7 +30,7 @@ scripts/sync-upstream.sh        # or: scripts/sync-upstream.sh <tag>
 git diff --stat
 ```
 
-`skills/.upstream-commit` records the upstream commit. `skills/.upstream-skills` lists the synced folders.
+The script empties `upstream/`, copies the skills again and writes the category folders into `.claude-plugin/plugin.json`. `upstream/.upstream-commit` records the upstream commit. The script stops if one of my skills has the same name as an upstream skill.
 
 In a new repo, run `/agents:setup-skills` once. Use `/agents:ask` to find the next skill.
 
@@ -46,6 +47,8 @@ claude plugin marketplace add awalvie/agents
 claude plugin install agents@awalvie-agents
 ```
 
+This plugin contains all of mattpocock/skills. Do not also install `mattpocock-skills@mattpocock`: if you do, each of those skills shows twice.
+
 Claude Code runs a copy in its plugin cache. After you push a change, update the plugin and restart Claude Code:
 
 ```
@@ -54,7 +57,7 @@ claude plugin update agents@awalvie-agents
 
 ## Other plugins
 
-I use [Impeccable](https://github.com/pbakaus/impeccable) for design work. Its engine sends an anonymous ping when it picks a design direction. To turn telemetry off for all projects, set this in `~/.claude/settings.json`. Then the engine also skips update checks, and new designs get no directions from its online catalog.
+I use [Impeccable](https://github.com/pbakaus/impeccable) for design work, and `/impeccable audit` and `/impeccable critique` to check a UI. Its engine sends an anonymous ping when it picks a design direction. To turn telemetry off for all projects, set this in `~/.claude/settings.json`. Then the engine also skips update checks, and new designs get no directions from its online catalog.
 
 ```json
 "env": { "DO_NOT_TRACK": "1" }
@@ -65,8 +68,10 @@ The engine also writes to `~/.impeccable/`. To keep a project out of the home fo
 ## Layout
 
 ```
-.claude-plugin/    plugin and marketplace manifests
-skills/<skill>/    a skill: SKILL.md and anything it needs
-scripts/           sync-upstream.sh
-output-styles/     output styles
+.claude-plugin/              plugin and marketplace manifests
+skills/<category>/<skill>/   my skills
+upstream/<category>/<skill>/ copies of mattpocock/skills
+scripts/                     sync-upstream.sh
+output-styles/               output styles
+LICENSE-mattpocock-skills    license of the copied skills
 ```
