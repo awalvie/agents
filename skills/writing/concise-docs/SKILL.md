@@ -14,8 +14,11 @@ chat that made the work is not part of it.
 - The file, folder or 1Password item, by name.
 - An example file in place of an explanation: "like `smoke-test.yaml`".
 - One line per fact. A section is a few lines.
-- Commit body: what the commit adds. Bullets for two or more changes, one
-  sentence for one.
+- Commit body or PR "What": what the change adds. Bullets for two or more
+  changes, one sentence for one.
+- A change line names the change and where it is: "Azure DNS config moved
+  from the `*.int.zivid.com` site to the global `acme_dns` option". It ends
+  there, with no "so", "because" or "to" clause.
 
 ## Route elsewhere
 
