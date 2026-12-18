@@ -10,7 +10,7 @@ My skills are in `skills/<category>/<skill>/`. Now there are three:
 |---|---|
 | `engineering/team-lead` | Rules that change the upstream flow skills when the main agent leads a team of Sonnet implementers |
 | `design/design-process` | Steps, each with an owner gate, to design a new app or site that looks good and distinct. Run by hand. |
-| `writing/concise-docs` | Cut a README, commit message, PR body or ticket note to what its reader needs |
+| `writing/concise` | Cut a README, commit message, PR body or ticket note to what its reader needs |
 
 To add a skill, make its folder and run `scripts/sync-upstream.sh`. The script adds each new category folder to `plugin.json`.
 

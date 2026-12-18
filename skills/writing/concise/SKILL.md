@@ -1,9 +1,9 @@
 ---
-name: concise-docs
+name: concise
 description: Cut a README, commit message, PR body or ticket note down to what its reader needs. Use when writing or editing any of them.
 ---
 
-# Concise docs
+# Concise
 
 A doc is a **reference**. It tells the reader what to do and what is true. The
 chat that made the work is not part of it.
