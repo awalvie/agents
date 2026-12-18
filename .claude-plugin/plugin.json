@@ -10,12 +10,14 @@
     "skills",
     "workflow",
     "engineering",
-    "design"
+    "design",
+    "writing"
   ],
   "outputStyles": "./output-styles/",
   "skills": [
     "./skills/engineering/",
     "./skills/design/",
+    "./skills/writing/",
     "./upstream/engineering/",
     "./upstream/productivity/"
   ]
